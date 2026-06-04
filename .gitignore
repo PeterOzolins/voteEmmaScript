@@ -1,0 +1,4 @@
+#Files for Git to Ignore
+
+#Python in my project directory
+python3
